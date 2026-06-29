@@ -1,0 +1,5 @@
+MYSQL_HOST = "localhost"
+MYSQL_USER = "root"
+MYSQL_PASSWORD = "Bunny0903"
+MYSQL_DATABASE = "qita_portal"
+SECRET_KEY = "qita_secret_2026"
